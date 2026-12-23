@@ -1,0 +1,47 @@
+# Secrets: never commit
+.env
+.env.*
+!.env.example
+*.jks
+*.keystore
+*.p12
+*.pem
+*.key
+keystore.properties
+google-services.json
+GoogleService-Info.plist
+*service-account*.json
+*serviceAccount*.json
+*firebase-adminsdk*.json
+
+# Android
+android/**/build/
+android/.gradle/
+android/.kotlin/
+android/.idea/
+android/local.properties
+android/captures/
+android/**/.cxx/
+*.apk
+*.aab
+
+# Web
+node_modules/
+web/.next/
+web/out/
+web/coverage/
+.vercel/
+*.tsbuildinfo
+
+# Backend
+backend/supabase/.temp/
+backend/supabase/.branches/
+.firebase/
+*-debug.log
+
+# Editors and OS
+.idea/
+.vscode/
+.obsidian/
+.DS_Store
+Thumbs.db
