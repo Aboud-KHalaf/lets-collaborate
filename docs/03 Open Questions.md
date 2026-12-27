@@ -40,4 +40,4 @@ created: 2026-12-21
 | Q-36 | إذا كان الهاتف والكمبيوتر على منطقتين زمنيتين مختلفتين، أيهما يحدد "اليوم"؟ | D-98 | ✅ |
 
 ---
-← [[Projects/Lets Collaborate/02 User Stories/00 Index|قصص المستخدم]] · [[Projects/Lets Collaborate/00 Start Here|البداية]] →
+← [[Projects/Lets Collaborate/02 User Stories/00 Index|قصص المستخدم]] · [[Projects/Lets Collaborate/00 Start Here|البداية]] · [[04 Android Architecture]] →
