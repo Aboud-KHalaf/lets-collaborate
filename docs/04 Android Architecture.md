@@ -69,4 +69,4 @@ Compose ← ViewModel ← Repository ← Room ⇄ المزامنة ⇄ Firestore
 - تُعاد جدولة التذكيرات بعد إعادة تشغيل الجهاز أو تغيّر الوقت أو المنطقة الزمنية.
 
 ---
-← [[03 Open Questions]] · [[Projects/Lets Collaborate/00 Start Here|البداية]] →
+← [[03 Open Questions]] · [[Projects/Lets Collaborate/00 Start Here|البداية]] · [[05 Data Model]] →
